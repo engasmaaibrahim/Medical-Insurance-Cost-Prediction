@@ -64,12 +64,18 @@ Applied to improve prediction performance by analyzing similarity between data p
 
 ---
 
+
 ## Model Evaluation
 
-The models were evaluated using:
+The models were evaluated using the **R² Score**, which measures how well the model explains the variance in the target variable.
 
-* **R² Score**
-R² Score helps determine how accurately the model predicts insurance costs.
+### Results
+
+- **K-Nearest Neighbors (KNN):** 0.777
+- **Linear Regression:** 0.718
+
+The KNN model achieved a higher R² score compared to Linear Regression, indicating better performance in predicting medical insurance costs.
+
 
 ---
 
