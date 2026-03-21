@@ -112,6 +112,6 @@ Testing multiple algorithms helps identify the most effective model for predicti
 
 ## Author
 
-**Asmaa Ibrahim Moussa**
-AI / Machine Learning Engineer
-Faculty of Engineering – Helwan University
+**Asmaa Ibrahim**
+AI & Machine Learning Engineer
+
